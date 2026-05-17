@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 "use strict";
 
-// Worktree Line Counter — LSP server.
+// Code Lens Line Counter — LSP server.
 // Responds to `textDocument/codeLens` with a single lens at line 0 showing
 // the file's line count and its +/- diff vs. the git worktree HEAD.
 
@@ -75,7 +75,7 @@ function handle(msg) {
           textDocumentSync: { openClose: true, change: 1, save: true },
           codeLensProvider: { resolveProvider: false },
         },
-        serverInfo: { name: "worktree-line-counter", version: "0.0.1" },
+        serverInfo: { name: "code-lens-line-counter", version: "0.0.1" },
       });
 
     case "initialized":
@@ -134,7 +134,7 @@ function makeLens(title) {
       start: { line: 0, character: 0 },
       end: { line: 0, character: 0 },
     },
-    command: { title, command: "worktree-line-counter.noop" },
+    command: { title, command: "code-lens-line-counter.noop" },
   };
 }
 

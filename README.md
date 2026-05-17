@@ -1,4 +1,4 @@
-# Worktree Line Counter — Zed Extension
+# Code Lens Line Counter — Zed Extension
 
 A local Zed extension that shows the **line count of the current file** plus the **+added / -removed** lines from `git diff` against the worktree's HEAD, rendered as a Code Lens pinned at the top of the file:
 
@@ -47,7 +47,7 @@ From the repository root:
 cargo build --release --target wasm32-wasip2
 ```
 
-This produces `target/wasm32-wasip2/release/worktree_line_counter.wasm`. Zed picks this up automatically when you install the directory as a dev extension — you do **not** need to copy it anywhere.
+This produces `target/wasm32-wasip2/release/code_lens_line_counter.wasm`. Zed picks this up automatically when you install the directory as a dev extension — you do **not** need to copy it anywhere.
 
 No build step is needed for the LSP server: it's plain JavaScript and ships as-is.
 
@@ -59,14 +59,14 @@ No build step is needed for the LSP server: it's plain JavaScript and ships as-i
 4. In the file picker, select this project's root directory (the one containing `extension.toml`).
 5. Zed compiles the WASM (if needed), registers the language server, and reloads.
 
-To uninstall, run **`zed: extensions`** → find *Worktree Line Counter* → **Uninstall**.
+To uninstall, run **`zed: extensions`** → find *Code Lens Line Counter* → **Uninstall**.
 
 ## Try it
 
 Open any file whose language is listed in `extension.toml` (Rust, Markdown, JS/TS, Python, Go, …). Within a second or two you should see the lens at the top of the buffer. Edit the file and save — the `+x / -y` counters update on the next code-lens refresh.
 
 > **Note on Zed + Code Lens.** Zed renders LSP code lenses inline above the target line. If you don't see anything, check that:
-> - The file's language matches one in `extension.toml > [language_servers.worktree-line-counter].languages`.
+> - The file's language matches one in `extension.toml > [language_servers.code-lens-line-counter].languages`.
 > - `node` is on Zed's `PATH` (launching Zed from a terminal that has `node` is the easiest way to guarantee this on macOS).
 > - The extension is enabled (`zed: extensions`).
 
@@ -74,7 +74,7 @@ Open any file whose language is listed in `extension.toml` (Rust, Markdown, JS/T
 
 The LSP writes diagnostics to **stderr**, which Zed routes to its language-server log:
 
-- Command palette → **`zed: open language server logs`** → pick *Worktree Line Counter*.
+- Command palette → **`zed: open language server logs`** → pick *Code Lens Line Counter*.
 
 Common failure modes:
 
@@ -93,7 +93,7 @@ Common failure modes:
 ## Layout
 
 ```
-worktree-line-counter/
+root/
 ├── Cargo.toml
 ├── extension.toml
 ├── README.md

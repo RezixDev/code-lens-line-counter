@@ -1,11 +1,11 @@
 {
-  "name": "worktree-line-counter-server",
+  "name": "code-lens-line-counter-server",
   "version": "0.0.1",
   "private": true,
   "description": "Minimal LSP server that reports a per-file line count + git worktree diff stats as a Code Lens.",
   "main": "server.js",
   "bin": {
-    "worktree-line-counter-server": "server.js"
+    "code-lens-line-counter-server": "server.js"
   },
   "engines": {
     "node": ">=18"

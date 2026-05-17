@@ -1,8 +1,8 @@
 use zed_extension_api::{self as zed, LanguageServerId, Result, Worktree};
 
-struct WorktreeLineCounter;
+struct CodeLensLineCounter;
 
-impl zed::Extension for WorktreeLineCounter {
+impl zed::Extension for CodeLensLineCounter {
     fn new() -> Self {
         Self
     }
@@ -24,4 +24,4 @@ impl zed::Extension for WorktreeLineCounter {
     }
 }
 
-zed::register_extension!(WorktreeLineCounter);
+zed::register_extension!(CodeLensLineCounter);

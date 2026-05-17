@@ -1,5 +1,5 @@
 [package]
-name = "worktree-line-counter"
+name = "code-lens-line-counter"
 version = "0.0.1"
 edition = "2021"
 publish = false

@@ -1,13 +1,13 @@
-id = "worktree-line-counter"
-name = "Worktree Line Counter"
+id = "code-lens-line-counter"
+name = "Code Lens Line Counter"
 version = "0.0.1"
 schema_version = 1
 authors = ["RezixDev"]
-description = "Displays Git worktree line counts via Code Lens"
-repository = "https://github.com/RezixDev/worktree-line-counter"
+description = "Displays file line counts and git worktree diffs via Code Lens"
+repository = "https://github.com/RezixDev/code-lens-line-counter"
 
-[language_servers.worktree-line-counter]
-name = "Worktree Line Counter"
+[language_servers.code-lens-line-counter]
+name = "Code Lens Line Counter"
 # Attach to the languages you want a line-count lens on.
 languages = [
   "Plain Text",
@@ -24,7 +24,6 @@ languages = [
   "YAML",
   "HTML",
   "CSS",
-  # --- New Languages Requested ---
   "C++",             # Covers .cpp, .hpp, .cc, .h
   "Objective-C++",   # Covers .mm
   "Metal",           # Covers .metal Shaders
