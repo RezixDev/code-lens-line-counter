@@ -1,0 +1,36 @@
+id = "worktree-line-counter"
+name = "Worktree Line Counter"
+version = "0.0.1"
+schema_version = 1
+authors = ["RezixDev"]
+description = "Displays Git worktree line counts via Code Lens"
+repository = "https://github.com/RezixDev/worktree-line-counter"
+
+[language_servers.worktree-line-counter]
+name = "Worktree Line Counter"
+# Attach to the languages you want a line-count lens on.
+languages = [
+  "Plain Text",
+  "Markdown",
+  "Rust",
+  "Go",
+  "TypeScript",
+  "TSX",
+  "JavaScript",
+  "JSX",
+  "Python",
+  "JSON",
+  "TOML",
+  "YAML",
+  "HTML",
+  "CSS",
+  # --- New Languages Requested ---
+  "C++",             # Covers .cpp, .hpp, .cc, .h
+  "Objective-C++",   # Covers .mm
+  "Metal",           # Covers .metal Shaders
+  "C",               # Covers standard .c
+  "C Header",        # Covers .h, .hpp
+]
+
+[granted_extension_capabilities]
+process = { exec = true } # Crucial: Allows the WASM side to spawn your LSP process
